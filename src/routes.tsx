@@ -3,9 +3,11 @@ import { BUSINESS } from '@/config/business';
 import { AboutPage, ContactPage, ReviewsPage } from '@/pages/InfoPages';
 import { AreaDetailPage, ServiceAreasPage } from '@/pages/AreaPages';
 import { HomePage } from '@/pages/HomePage';
+import { BlogDetailPage, BlogListPage } from '@/pages/BlogPages';
 import { NotFoundPage } from '@/pages/NotFoundPage';
 import { ServiceDetailPage } from '@/pages/ServiceDetailPage';
 import { ServiceListPage } from '@/pages/ServiceListPage';
+import { findArticleBySlug } from '@/data/articles';
 import { findServiceAreaBySlug } from '@/data/areas';
 import { SERVICES, findServiceBySlug, servicesWithTag } from '@/data/services';
 
@@ -64,6 +66,14 @@ export function renderRoute(path: string): ReactNode {
       return <ReviewsPage />;
     case '/contact':
       return <ContactPage />;
+    case '/blog':
+      return <BlogListPage />;
+  }
+
+  if (route.startsWith('/blog/')) {
+    const articleSlug = route.slice('/blog/'.length);
+    const article = findArticleBySlug(articleSlug);
+    if (article) return <BlogDetailPage article={article} />;
   }
 
   if (route.endsWith(LOCATION_SUFFIX)) {

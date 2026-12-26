@@ -70,17 +70,17 @@ export const SERVICES: Service[] = [
       'Air conditioner troubleshooting',
       'Air conditioning repair Lawrenceville',
     ],
-    seoTitle: 'AC Repair Lawrenceville GA | Budget Repair Solutions',
+    seoTitle: 'AC Repair Lawrenceville, GA | Budget Repair Solutions',
     seoDescription:
       'AC not cooling, blowing warm air, or leaking? Call Budget Repair Solutions at (470) 348-6086 for reliable AC repair in Lawrenceville, GA. Direct technician support.',
-    h1: 'Air Conditioning Repair in Lawrenceville, GA',
+    h1: 'AC Repair in Lawrenceville, GA',
     tags: ['cooling'],
     icon: Snowflake,
     image: 'https://images.pexels.com/photos/16848596/pexels-photo-16848596.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
     imageAlt: 'Outdoor air conditioning condenser unit mounted on a brick wall',
     summary: 'Diagnosis and repair when your air conditioner runs but no longer cools the way it should.',
     intro:
-      'When an air conditioner stops cooling during a humid Georgia summer, the cause is rarely random. It is usually a specific mechanical or electrical failure: a low refrigerant charge from an undetected joint leak, a failing dual-run capacitor, a clogged evaporator coil, or a backed-up condensate drain tripping safety switches. Repair starts with structured diagnostic testing so you are never paying for parts that still work.',
+      'Is your air conditioner blowing warm air, struggling to cool your home, or making unusual noises? Budget Repair Solutions provides air conditioning repair services in Lawrenceville, Georgia. Our team can help diagnose common cooling problems—such as a low refrigerant charge from an undetected joint leak, a failing dual-run capacitor, a clogged evaporator coil, or a backed-up condensate drain—and explain the available repair options.',
     symptomsTitle: 'Signs Your Air Conditioner Needs Repair',
     problems: [
       'AC not blowing cold air: Unit runs continuously but vents discharge lukewarm or room-temperature air',

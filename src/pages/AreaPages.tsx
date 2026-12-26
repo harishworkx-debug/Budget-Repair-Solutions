@@ -225,6 +225,13 @@ export function AreaDetailPage({ area }: { area: ServiceArea }) {
             <p className="leading-relaxed">
               If you need additional heating and cooling assistance, explore our{' '}
               <Link
+                to="/ac-repair-lawrenceville-ga"
+                className="font-bold text-sky-800 underline underline-offset-2 hover:text-navy-900"
+              >
+                AC Repair in Lawrenceville
+              </Link>
+              ,{' '}
+              <Link
                 to="/hvac-repair-lawrenceville-ga"
                 className="font-bold text-sky-800 underline underline-offset-2 hover:text-navy-900"
               >
@@ -492,8 +499,8 @@ export function ServiceAreasPage() {
   const crumbs = [{ label: 'Home', to: '/' }, { label: 'Service Areas' }];
 
   useSeo({
-    title: `HVAC Service Areas in Georgia | Budget Repair Solutions`,
-    description: `Explore HVAC service areas in Georgia served by Budget Repair Solutions. Your local HVAC company near Lawrenceville providing dependable local AC services and heating care. Call ${BUSINESS.phoneDisplay}.`,
+    title: `HVAC Service Areas in Gwinnett County, GA | ${BUSINESS.name}`,
+    description: `Explore HVAC service areas in Gwinnett County, GA served by ${BUSINESS.name}. Your local HVAC contractor near Lawrenceville providing AC repair, heating, furnace, and maintenance services. Call ${BUSINESS.phoneDisplay}.`,
     path: '/service-areas',
     breadcrumbs: crumbs,
   });
@@ -501,11 +508,11 @@ export function ServiceAreasPage() {
   return (
     <>
       <PageHeader
-        eyebrow="Service Areas"
-        title="HVAC Service Areas in Georgia"
-        description={`Budget Repair Solutions is an established HVAC company near Lawrenceville, delivering trusted local AC services and heating solutions throughout Gwinnett County and the Atlanta metro area.`}
+        eyebrow="Service Areas • Gwinnett County, GA"
+        title="HVAC Service Areas in Gwinnett County, GA"
+        description={`${BUSINESS.name} is a local HVAC contractor in Lawrenceville, GA, delivering trusted AC repair, heating repair, furnace service, and seasonal maintenance throughout Gwinnett County and nearby communities.`}
         crumbs={crumbs}
-        actions={<PhoneButton label="Call Now" variant="primary" className="px-8 py-4 text-base" />}
+        actions={<PhoneButton label="Call for HVAC Service" variant="primary" className="px-8 py-4 text-base" />}
       />
 
       {/* Main Base Hub Card */}

@@ -64,6 +64,11 @@ export function SiteFooter() {
                   All Georgia Service Areas
                 </Link>
               </li>
+              <li>
+                <Link to="/blog" className="transition hover:text-white">
+                  HVAC Learning Center
+                </Link>
+              </li>
             </ul>
           </div>
         </div>

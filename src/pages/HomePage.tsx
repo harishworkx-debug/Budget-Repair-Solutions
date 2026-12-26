@@ -275,8 +275,8 @@ function ServiceSpotlight({
 
 export function HomePage() {
   useSeo({
-    title: `HVAC Repair & AC Services in Lawrenceville, GA | ${BUSINESS.name}`,
-    description: `Budget Repair Solutions provides heating and air conditioning services for homeowners in Lawrenceville, Georgia, and surrounding communities. Call (470) 348-6086.`,
+    title: `HVAC Contractor in Lawrenceville, GA | ${BUSINESS.name}`,
+    description: `Need HVAC or AC repair in Lawrenceville, GA? Contact ${BUSINESS.name} for air conditioning, heating, furnace and heat pump services. Call ${BUSINESS.phoneDisplay}.`,
     path: '/',
     faqs: HOME_FAQS,
   });
@@ -301,7 +301,7 @@ export function HomePage() {
             HVAC Contractor • {locationLabel}
           </p>
           <h1 className="max-w-3xl text-4xl font-bold leading-[1.1] sm:text-5xl lg:text-6xl">
-            Reliable HVAC & Air Conditioning Services in Lawrenceville, GA
+            HVAC Repair & Air Conditioning Services in Lawrenceville, GA
           </h1>
           <div className="max-w-2xl space-y-3 text-lg leading-relaxed text-white/85">
             <p>
@@ -312,7 +312,7 @@ export function HomePage() {
             </p>
           </div>
           <div className="flex flex-col gap-4 sm:flex-row">
-            <PhoneButton label={`Call Budget Repair Solutions: ${BUSINESS.phoneDisplay}`} variant="primary" className="px-8 py-4 text-base" />
+            <PhoneButton label={`Call for HVAC Service: ${BUSINESS.phoneDisplay}`} variant="primary" className="px-8 py-4 text-base" />
             <Link
               to="/hvac-services"
               className="inline-flex items-center justify-center gap-2 rounded-full border border-white/40 px-8 py-4 text-base font-bold text-white transition hover:border-white hover:bg-white/10"
